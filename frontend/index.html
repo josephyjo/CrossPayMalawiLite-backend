@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CrossPayMalawi Lite</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>CrossPayMalawi Lite</h1>
+    <p>Your community savings ledger</p>
+  </header>
+
+  <main>
+    <!-- Groups -->
+    <section id="groups">
+      <h2>Savings Groups</h2>
+      <ul id="groupList"></ul>
+      <form id="createGroupForm">
+        <input type="text" id="groupName" placeholder="Group name" required>
+        <input type="text" id="groupDesc" placeholder="Description">
+        <button type="submit">Create Group</button>
+      </form>
+    </section>
+
+    <!-- Members -->
+    <section id="members">
+      <h2>Group Members</h2>
+      <ul id="memberList"></ul>
+      <form id="addMemberForm">
+        <input type="number" id="memberUserId" placeholder="User ID" required>
+        <input type="text" id="memberRole" placeholder="Role (e.g. treasurer)">
+        <button type="submit">Add Member</button>
+      </form>
+    </section>
+
+    <!-- Transactions -->
+    <section id="transactions">
+      <h2>Group Transactions</h2>
+      <ul id="transactionList"></ul>
+      <form id="addTransactionForm">
+        <input type="number" id="amount" placeholder="Amount" required>
+        <label for="type">Type</label>
+        <select id="type">
+          <option value="contribution">Contribution</option>
+          <option value="loan">Loan</option>
+          <option value="payout">Payout</option>
+        </select>
+        <input type="text" id="notes" placeholder="Notes">
+        <button type="submit">Add Transaction</button>
+      </form>
+    </section>
+
+    <!-- Balance -->
+    <section id="balance">
+      <h2>Group Balance</h2>
+      <p id="balanceValue">Loading...</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
